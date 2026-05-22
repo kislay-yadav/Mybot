@@ -1,0 +1,15 @@
+{
+  "_info": "Edit this file and press Reload Config in bot — no redeploy needed!",
+  "app_name": "SecureLink Portal",
+  "app_tagline": "Military-grade encrypted session management. Your data never leaves unencrypted.",
+  "footer_text": "© 2025 SecureLink · IND Encrypted · E2E Protocol v4.2",
+  "min_delay": 45,
+  "max_delay": 120,
+  "cycle_min_minutes": 60,
+  "cycle_max_minutes": 120,
+  "keep_alive_interval_seconds": 840,
+  "plugins": {
+    "response_forwarder": true,
+    "auto_link_opener": true
+  }
+}
